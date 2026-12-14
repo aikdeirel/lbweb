@@ -27,11 +27,11 @@
     "test:server": "node scripts/test-server.js"
   },
   "dependencies": {
-    "@astrojs/node": "^11.1.15",
+    "@astrojs/node": "^11.2.0",
     "astro": "^7.4.14"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.2",
-    "@types/node": "^26.6.11"
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
   }
 }
